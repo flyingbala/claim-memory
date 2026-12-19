@@ -1,0 +1,202 @@
+{
+  "as_of": "2025-05-05",
+  "description": "Hand-labeled ground truth for 25 Monday claims (all 20 urgent claims + 5 negative/watch controls).",
+  "claims": {
+    "WF25-10412": {
+      "in_top_20": true,
+      "missed_rules": [
+        5
+      ],
+      "has_conflict": true,
+      "broken_promises": 1
+    },
+    "WF25-10438": {
+      "in_top_20": true,
+      "missed_rules": [
+        2,
+        5
+      ],
+      "has_conflict": true,
+      "broken_promises": 0
+    },
+    "WF25-10455": {
+      "in_top_20": true,
+      "missed_rules": [
+        5
+      ],
+      "has_conflict": true,
+      "broken_promises": 1
+    },
+    "WF25-10467": {
+      "in_top_20": true,
+      "missed_rules": [
+        1,
+        2
+      ],
+      "has_conflict": false,
+      "broken_promises": 1
+    },
+    "WF25-10471": {
+      "in_top_20": true,
+      "missed_rules": [
+        2
+      ],
+      "has_conflict": false,
+      "broken_promises": 0
+    },
+    "WF25-10483": {
+      "in_top_20": true,
+      "missed_rules": [
+        5
+      ],
+      "has_conflict": false,
+      "broken_promises": 1
+    },
+    "WF25-10496": {
+      "in_top_20": true,
+      "missed_rules": [
+        3
+      ],
+      "has_conflict": true,
+      "broken_promises": 0
+    },
+    "WF25-10502": {
+      "in_top_20": true,
+      "missed_rules": [
+        3
+      ],
+      "has_conflict": true,
+      "broken_promises": 0
+    },
+    "WF25-10519": {
+      "in_top_20": true,
+      "missed_rules": [
+        2,
+        7
+      ],
+      "has_conflict": false,
+      "broken_promises": 0
+    },
+    "WF25-10524": {
+      "in_top_20": true,
+      "missed_rules": [
+        3
+      ],
+      "has_conflict": false,
+      "broken_promises": 0
+    },
+    "WF25-10533": {
+      "in_top_20": true,
+      "missed_rules": [
+        7
+      ],
+      "has_conflict": false,
+      "broken_promises": 0
+    },
+    "WF25-10540": {
+      "in_top_20": true,
+      "missed_rules": [
+        2,
+        3
+      ],
+      "has_conflict": true,
+      "broken_promises": 0
+    },
+    "WF25-10548": {
+      "in_top_20": true,
+      "missed_rules": [
+        3,
+        6
+      ],
+      "has_conflict": false,
+      "broken_promises": 0
+    },
+    "WF25-10555": {
+      "in_top_20": true,
+      "missed_rules": [
+        2
+      ],
+      "has_conflict": false,
+      "broken_promises": 1
+    },
+    "WF25-10561": {
+      "in_top_20": true,
+      "missed_rules": [
+        5
+      ],
+      "has_conflict": false,
+      "broken_promises": 0
+    },
+    "WF25-10570": {
+      "in_top_20": true,
+      "missed_rules": [
+        5
+      ],
+      "has_conflict": true,
+      "broken_promises": 0
+    },
+    "WF25-10578": {
+      "in_top_20": true,
+      "missed_rules": [
+        4
+      ],
+      "has_conflict": false,
+      "broken_promises": 0
+    },
+    "WF25-10586": {
+      "in_top_20": true,
+      "missed_rules": [
+        2
+      ],
+      "has_conflict": false,
+      "broken_promises": 0
+    },
+    "WF25-10594": {
+      "in_top_20": true,
+      "missed_rules": [
+        2,
+        3
+      ],
+      "has_conflict": true,
+      "broken_promises": 0
+    },
+    "WF25-10603": {
+      "in_top_20": true,
+      "missed_rules": [
+        1
+      ],
+      "has_conflict": false,
+      "broken_promises": 0
+    },
+    "WF25-10646": {
+      "in_top_20": false,
+      "missed_rules": [],
+      "has_conflict": false,
+      "broken_promises": 0
+    },
+    "WF25-10671": {
+      "in_top_20": false,
+      "missed_rules": [],
+      "has_conflict": false,
+      "broken_promises": 0
+    },
+    "WF25-10677": {
+      "in_top_20": false,
+      "missed_rules": [],
+      "has_conflict": false,
+      "broken_promises": 0
+    },
+    "WF25-10683": {
+      "in_top_20": false,
+      "missed_rules": [],
+      "has_conflict": false,
+      "broken_promises": 0
+    },
+    "WF25-10688": {
+      "in_top_20": false,
+      "missed_rules": [],
+      "has_conflict": false,
+      "broken_promises": 0
+    }
+  }
+}

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claim-memory"
+version = "1.0.0"
+description = "Source-cited claim timeline, legal deadline compliance, and human-gated triage engine for wildfire claims."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "openpyxl>=3.1.0",
+]
+
+[project.scripts]
+claim-memory = "claim_memory.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
